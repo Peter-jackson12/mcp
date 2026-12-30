@@ -1,0 +1,5 @@
+# 답안 노트북과 README만 올린다. .env, 가상환경, 데이터, 원본 문제는 모두 제외한다.
+*
+!/.gitignore
+!/README.md
+!/*_답안.ipynb
